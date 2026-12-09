@@ -1,0 +1,867 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>John Michael G. Aragon | Portfolio</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style type="text/tailwindcss">
+        @theme key {
+            --color-accent: #6ee7d2;
+            --color-darkbg: #0b1120;
+            --color-cardbg: #111b2e;
+        }
+    </style>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .fade-in {
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .gallery-img {
+            transition: transform 0.5s;
+        }
+
+        .gallery-img:hover {
+            transform: scale(1.08);
+        }
+
+        section {
+            scroll-margin-top: 100px;
+        }
+    </style>
+</head>
+
+<body class="bg-darkbg text-white">
+
+    <header class="sticky top-0 z-50 bg-cardbg shadow-lg">
+
+        <div class="max-w-7xl mx-auto px-6 py-5 flex flex-col md:flex-row justify-between items-center gap-4">
+
+            <h2 class="text-2xl font-bold text-accent">
+                M4YKEL
+            </h2>
+
+            <nav class="flex flex-wrap justify-center gap-4 text-sm md:text-base">
+
+                <a href="#home" class="hover:text-accent transition">Home</a>
+
+                <a href="#about" class="hover:text-accent transition">About</a>
+
+                <a href="#video" class="hover:text-accent transition">Introduction</a>
+
+                <a href="#skills" class="hover:text-accent transition">Skills</a>
+
+                <a href="#projects" class="hover:text-accent transition">Projects</a>
+
+                <a href="#memories" class="hover:text-accent transition">Memories</a>
+
+                <a href="#exhibit" class="hover:text-accent transition">Exhibit Visit</a>
+
+                <a href="#education" class="hover:text-accent transition">Education</a>
+
+                <a href="#contact" class="hover:text-accent transition">Contact</a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+    <section id="home" class="min-h-screen flex items-center px-6 py-20 fade-in">
+
+        <div class="max-w-7xl mx-auto w-full flex flex-col-reverse md:flex-row items-center justify-between gap-12">
+
+            <div class="text-center md:text-left max-w-2xl">
+
+                <h3 class="text-accent text-xl font-semibold mb-3">
+                    Hello, I'm
+                </h3>
+
+                <h1 class="text-4xl md:text-6xl font-bold mb-4">
+                    John Michael
+                    <span class="text-accent">G. Aragon</span>
+                </h1>
+
+                <h2 class="text-2xl text-accent font-semibold mb-5">
+                    BSIT Student
+                </h2>
+
+                <p class="text-gray-300 text-lg leading-relaxed mb-8">
+
+                    Welcome to my personal portfolio website!
+
+                    I am an Information Technology student passionate
+                    about programming, web development, fitness,
+                    and learning new technologies.
+
+                </p>
+
+                <a href="#about"
+                   class="inline-block bg-accent text-darkbg font-bold px-8 py-3 rounded-full
+                          hover:bg-white hover:-translate-y-1 hover:shadow-lg
+                          transition duration-300">
+
+                    More About Me
+
+                </a>
+
+            </div>
+
+
+            <div class="shrink-0">
+
+                <img
+                    src="Profile.jfif"
+                    alt="John Michael G. Aragon"
+                    class="w-56 h-56 md:w-72 md:h-72 object-cover rounded-full
+                           border-4 border-accent shadow-xl
+                           hover:scale-110 hover:rotate-3
+                           hover:shadow-[0_0_40px_#6ee7d2]
+                           transition duration-500"
+                >
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    
+    <section id="about" class="py-24 px-6">
+
+        <div class="max-w-5xl mx-auto">
+
+            <h2 class="text-4xl font-bold text-accent text-center mb-12">
+                About Me
+            </h2>
+
+            <div class="bg-cardbg p-8 md:p-12 rounded-2xl shadow-lg
+                        hover:-translate-y-2
+                        hover:shadow-[0_5px_25px_rgba(110,231,210,0.15)]
+                        transition duration-300">
+
+                <p class="text-gray-300 text-lg leading-relaxed text-center mb-5">
+
+                    My name is John Michael G. Aragon, a Bachelor of
+                    Science in Information Technology (BSIT) student
+                    at Filamer Christian University.
+
+                </p>
+
+                <p class="text-gray-300 text-lg leading-relaxed text-center mb-5">
+
+                    I am passionate about technology, programming,
+                    and web development. I enjoy learning new skills
+                    and improving my knowledge in Information Technology.
+
+                </p>
+
+                <p class="text-gray-300 text-lg leading-relaxed text-center">
+
+                    Aside from studying, I also enjoy going to the gym
+                    and working out. Fitness is one of my hobbies because
+                    it helps me stay healthy, disciplined, and motivated.
+                    I believe in improving myself both physically and mentally.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section id="video" class="py-24 px-6 bg-[#0e1729]">
+
+        <div class="max-w-5xl mx-auto">
+
+            <h2 class="text-4xl font-bold text-accent text-center mb-5">
+                Introducing Myself
+            </h2>
+
+            <p class="text-gray-400 text-center mb-12 max-w-2xl mx-auto">
+
+                Get to know me through my personal introduction video
+                and learn more about my journey as an IT student.
+
+            </p>
+
+            <div class="bg-cardbg p-6 md:p-8 rounded-2xl shadow-lg
+                        hover:shadow-[0_5px_25px_rgba(110,231,210,0.15)]
+                        transition duration-300">
+
+                <video
+                    controls
+                    poster="INTRO PIC.jpg"
+                    class="w-full rounded-xl max-h-[550px] bg-black">
+
+                    <source src="intro.mp4" type="video/mp4">
+
+                </video>
+
+                <h3 class="text-2xl font-bold text-accent mt-6 mb-3 text-center">
+                    My Personal Introduction
+                </h3>
+
+                <p class="text-gray-300 text-center leading-relaxed">
+
+                    Hello! I am John Michael G. Aragon,
+                    a BSIT student from Filamer Christian University.
+                    Welcome to my personal portfolio!
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <section id="skills" class="py-24 px-6">
+
+        <div class="max-w-6xl mx-auto">
+
+            <h2 class="text-4xl font-bold text-accent text-center mb-12">
+                My Skills
+            </h2>
+
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+
+                <div class="bg-cardbg p-8 rounded-xl text-center border border-transparent
+                            hover:border-accent hover:-translate-y-3
+                            hover:shadow-lg transition duration-300">
+
+                    <h3 class="text-2xl font-bold text-accent">Python</h3>
+
+                </div>
+
+                <div class="bg-cardbg p-8 rounded-xl text-center border border-transparent
+                            hover:border-accent hover:-translate-y-3
+                            hover:shadow-lg transition duration-300">
+
+                    <h3 class="text-2xl font-bold text-accent">Java</h3>
+
+                </div>
+
+                <div class="bg-cardbg p-8 rounded-xl text-center border border-transparent
+                            hover:border-accent hover:-translate-y-3
+                            hover:shadow-lg transition duration-300">
+
+                    <h3 class="text-2xl font-bold text-accent">CSS</h3>
+
+                </div>
+
+                <div class="bg-cardbg p-8 rounded-xl text-center border border-transparent
+                            hover:border-accent hover:-translate-y-3
+                            hover:shadow-lg transition duration-300">
+
+                    <h3 class="text-2xl font-bold text-accent">C++</h3>
+
+                </div>
+
+                <div class="bg-cardbg p-8 rounded-xl text-center border border-transparent
+                            hover:border-accent hover:-translate-y-3
+                            hover:shadow-lg transition duration-300">
+
+                    <h3 class="text-2xl font-bold text-accent">HTML</h3>
+
+                </div>
+
+                <div class="bg-cardbg p-8 rounded-xl text-center border border-transparent
+                            hover:border-accent hover:-translate-y-3
+                            hover:shadow-lg transition duration-300">
+
+                    <h3 class="text-2xl font-bold text-accent">JavaScript</h3>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section id="projects" class="py-24 px-6">
+
+        <div class="max-w-6xl mx-auto">
+
+            <h2 class="text-4xl font-bold text-accent text-center mb-5">
+                My Projects
+            </h2>
+
+            <p class="text-gray-400 text-center mb-12 max-w-2xl mx-auto">
+
+                Here are some of my programming projects,
+                school activities, and accomplishments.
+
+            </p>
+
+            <div class="grid md:grid-cols-3 gap-8">
+
+                
+                <div class="bg-cardbg p-6 rounded-xl border border-transparent
+                            hover:-translate-y-3 hover:shadow-xl
+                            hover:border-accent transition duration-300">
+
+                    <img
+                        src="1st project.jfif"
+                        alt="Personal Portfolio Project"
+                        class="w-full h-48 object-cover rounded-xl mb-5 gallery-img"
+                    >
+
+                    <h3 class="text-2xl font-bold text-accent mb-4">
+                        Personal Portfolio
+                    </h3>
+
+                    <p class="text-gray-300 leading-relaxed">
+
+                        A personal website that introduces myself,
+                        my skills, education, and interests.
+
+                    </p>
+
+                </div>
+
+
+               
+                <div class="bg-cardbg p-6 rounded-xl border border-transparent
+                            hover:-translate-y-3 hover:shadow-xl
+                            hover:border-accent transition duration-300">
+
+                    <img
+                        src="2nd.jfif"
+                        alt="Smart Parking System"
+                        class="w-full h-48 object-cover rounded-xl mb-5 gallery-img"
+                    >
+
+                    <h3 class="text-2xl font-bold text-accent mb-4">
+                        Smart Parking System
+                    </h3>
+
+                    <p class="text-gray-300 leading-relaxed">
+
+                       A sample Smart Parking System project designed to help drivers find available parking spaces and manage parking slot reservations efficiently.
+
+                    </p>
+
+                </div>
+
+
+               
+                <div class="bg-cardbg p-6 rounded-xl border border-transparent
+                            hover:-translate-y-3 hover:shadow-xl
+                            hover:border-accent transition duration-300">
+
+                    <img
+                        src="3rd.jfif"
+                        alt="Programming Activities"
+                        class="w-full h-48 object-cover rounded-xl mb-5 gallery-img"
+                    >
+
+                    <h3 class="text-2xl font-bold text-accent mb-4">
+                        Programming Activities
+                    </h3>
+
+                    <p class="text-gray-300 leading-relaxed">
+
+                        Different programming exercises and activities
+                        created while learning programming languages.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <section id="memories" class="py-24 px-6 bg-[#0e1729]">
+
+        <div class="max-w-6xl mx-auto">
+
+            <h2 class="text-4xl font-bold text-accent text-center mb-4">
+                My Memories & Experiences
+            </h2>
+
+            <p class="text-gray-400 text-center mb-12 max-w-2xl mx-auto">
+
+                A collection of unforgettable moments, experiences,
+                adventures, and memories throughout my journey.
+
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+
+                
+                <div class="group bg-cardbg rounded-2xl overflow-hidden shadow-lg
+                            hover:-translate-y-2 hover:shadow-xl transition duration-300">
+
+                    <div class="overflow-hidden">
+
+                        <img
+                            src="Gym Picture.jfif"
+                            alt="Gym memories"
+                            class="w-full h-64 object-cover gallery-img"
+                        >
+
+                    </div>
+
+                    <div class="p-5">
+
+                        <h3 class="text-xl font-bold text-accent mb-2">
+                            Gym Moment
+                        </h3>
+
+                        <p class="text-gray-400">
+
+                            My fitness journey, workouts, and moments
+                            of self-improvement.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+               
+                <div class="group bg-cardbg rounded-2xl overflow-hidden shadow-lg
+                            hover:-translate-y-2 hover:shadow-xl transition duration-300">
+
+                    <div class="overflow-hidden">
+
+                        <img
+                            src="School Events.jfif"
+                            alt="School memories"
+                            class="w-full h-64 object-cover gallery-img"
+                        >
+
+                    </div>
+
+                    <div class="p-5">
+
+                        <h3 class="text-xl font-bold text-accent mb-2">
+                            School Life
+                        </h3>
+
+                        <p class="text-gray-400">
+
+                            Capturing memorable moments and experiences
+                            as a BSIT student.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+              
+                <div class="group bg-cardbg rounded-2xl overflow-hidden shadow-lg
+                            hover:-translate-y-2 hover:shadow-xl transition duration-300">
+
+                    <div class="overflow-hidden">
+
+                        <img
+                            src="family.20.jfif"
+                            alt="Friends memories"
+                            class="w-full h-64 object-cover gallery-img"
+                        >
+
+                    </div>
+
+                    <div class="p-5">
+
+                        <h3 class="text-xl font-bold text-accent mb-2">
+                            Friends & Memories
+                        </h3>
+
+                        <p class="text-gray-400">
+
+                            Special moments, laughter, and unforgettable
+                            experiences with friends.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                
+                <div class="group bg-cardbg rounded-2xl overflow-hidden shadow-lg
+                            hover:-translate-y-2 hover:shadow-xl transition duration-300">
+
+                    <div class="overflow-hidden">
+
+                        <img
+                            src="adventures.jfif"
+                            alt="Travel memories"
+                            class="w-full h-64 object-cover gallery-img"
+                        >
+
+                    </div>
+
+                    <div class="p-5">
+
+                        <h3 class="text-xl font-bold text-accent mb-2">
+                            Travel & Adventures
+                        </h3>
+
+                        <p class="text-gray-400">
+
+                            Exploring new places and experiencing
+                            different adventures.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                
+                <div class="group bg-cardbg rounded-2xl overflow-hidden shadow-lg
+                            hover:-translate-y-2 hover:shadow-xl transition duration-300">
+
+                    <div class="overflow-hidden">
+
+                        <img
+                            src="School Family.jfif"
+                            alt="Special events"
+                            class="w-full h-64 object-cover gallery-img"
+                        >
+
+                    </div>
+
+                    <div class="p-5">
+
+                        <h3 class="text-xl font-bold text-accent mb-2">
+                            Special Events
+                        </h3>
+
+                        <p class="text-gray-400">
+
+                            Celebrations, gatherings, and important
+                            moments worth remembering.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                
+                <div class="group bg-cardbg rounded-2xl overflow-hidden shadow-lg
+                            hover:-translate-y-2 hover:shadow-xl transition duration-300">
+
+                    <div class="overflow-hidden">
+
+                        <img
+                            src="my life.jfif"
+                            alt="Everyday memories"
+                            class="w-full h-64 object-cover gallery-img"
+                        >
+
+                    </div>
+
+                    <div class="p-5">
+
+                        <h3 class="text-xl font-bold text-accent mb-2">
+                            Everyday Moments
+                        </h3>
+
+                        <p class="text-gray-400">
+
+                            Simple everyday moments that make life
+                            meaningful and memorable.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <p class="text-center text-gray-400 mt-12 italic">
+
+                "Collect moments, not things. Every memory tells a story."
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+    
+    <section id="exhibit" class="py-24 px-6">
+
+        <div class="max-w-6xl mx-auto">
+
+            <h2 class="text-4xl font-bold text-accent text-center mb-4">
+                My Exhibit Visit
+            </h2>
+
+            <p class="text-gray-400 text-center mb-12 max-w-2xl mx-auto">
+
+                A collection of my experiences, activities,
+                and memorable moments during our exhibit visit.
+
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+
+                
+                <div class="group bg-cardbg rounded-2xl overflow-hidden shadow-lg
+                            hover:-translate-y-2 hover:shadow-xl transition duration-300">
+
+                    <div class="overflow-hidden">
+
+                        <img
+                            src="exibit1.jfif"
+                            alt="Exhibit Visit Photo 1"
+                            class="w-full h-64 object-cover gallery-img"
+                        >
+
+                    </div>
+
+                    <div class="p-6">
+
+                        <h3 class="text-xl font-bold text-accent mb-2">
+                            Exhibit Experience
+                        </h3>
+
+                        <p class="text-gray-400">
+
+                            My first memorable moment during the exhibit.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                
+                <div class="group bg-cardbg rounded-2xl overflow-hidden shadow-lg
+                            hover:-translate-y-2 hover:shadow-xl transition duration-300">
+
+                    <div class="overflow-hidden">
+
+                        <img
+                            src="exi.jfif"
+                            alt="Exhibit Visit Photo 2"
+                            class="w-full h-64 object-cover gallery-img"
+                        >
+
+                    </div>
+
+                    <div class="p-6">
+
+                        <h3 class="text-xl font-bold text-accent mb-2">
+                            Exhibit Activities
+                        </h3>
+
+                        <p class="text-gray-400">
+
+                            Exploring the different activities and displays.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+               
+                <div class="group bg-cardbg rounded-2xl overflow-hidden shadow-lg
+                            hover:-translate-y-2 hover:shadow-xl transition duration-300">
+
+                    <div class="overflow-hidden">
+
+                        <img
+                            src="exibit3.jfif"
+                            alt="Exhibit Visit Photo 3"
+                            class="w-full h-64 object-cover gallery-img"
+                        >
+
+                    </div>
+
+                    <div class="p-6">
+
+                        <h3 class="text-xl font-bold text-accent mb-2">
+                            Special Memories
+                        </h3>
+
+                        <p class="text-gray-400">
+
+                            Capturing unforgettable moments with everyone.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <p class="text-center text-gray-400 mt-12 italic">
+
+                "Every experience is an opportunity to learn something new."
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <section id="education" class="py-24 px-6">
+
+        <div class="max-w-4xl mx-auto">
+
+            <h2 class="text-4xl font-bold text-accent text-center mb-12">
+                Education
+            </h2>
+
+            <div class="bg-cardbg p-8 rounded-xl border-l-4 border-accent
+                        hover:translate-x-2 transition duration-300">
+
+                <h3 class="text-2xl font-bold text-accent mb-3">
+
+                    Filamer Christian University
+
+                </h3>
+
+                <p class="text-gray-300 text-lg">
+
+                    Bachelor of Science in Information Technology (BSIT)
+
+                </p>
+
+                <p class="text-gray-400 mt-2">
+
+                    College Student
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    
+    <section id="contact" class="py-24 px-6 bg-[#0e1729]">
+
+        <div class="max-w-3xl mx-auto">
+
+            <h2 class="text-4xl font-bold text-accent text-center mb-12">
+                Contact Me
+            </h2>
+
+            <div class="bg-cardbg p-8 md:p-12 rounded-2xl text-center shadow-lg
+                        hover:shadow-[0_5px_25px_rgba(110,231,210,0.15)]
+                        transition duration-300">
+
+                <p class="text-gray-300 text-lg mb-6">
+
+                    Feel free to contact me through my email.
+
+                </p>
+
+                <p class="text-gray-300 mb-4">
+
+                    <span class="font-bold text-accent">Email:</span>
+
+                    <a href="mailto:Johnmichaelaragon13@gmail.com"
+                       class="hover:text-accent transition duration-300 break-all">
+
+                        Johnmichaelaragon13@gmail.com
+
+                    </a>
+
+                </p>
+
+                <p class="text-gray-300 mb-4">
+
+                    <span class="font-bold text-accent">School:</span>
+
+                    Filamer Christian University
+
+                </p>
+
+                <p class="text-gray-300">
+
+                    <span class="font-bold text-accent">Course:</span>
+
+                    BSIT
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+ 
+    <footer class="bg-cardbg text-center py-6 px-4">
+
+        <p class="text-gray-400">
+
+            &copy; 2026 John Michael G. Aragon. All Rights Reserved.
+
+        </p>
+
+        <p class="text-accent mt-2">
+
+            Designed by M4YKEL
+
+        </p>
+
+    </footer>
+
+</body>
+</html>
